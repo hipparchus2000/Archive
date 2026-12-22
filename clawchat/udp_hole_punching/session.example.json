@@ -1,0 +1,10 @@
+{
+  "messages": [
+    {
+      "role": "user",
+      "content": "Example fake message"
+    }
+  ],
+  "system_prompt": "Example only",
+  "last_saved": "2000-01-01T00:00:00Z"
+}
